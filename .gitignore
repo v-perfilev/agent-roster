@@ -1,0 +1,17 @@
+# Secrets never belong here (bot tokens live in ~/.hermes/profiles/<team>/.env)
+.env
+.env.*
+*.pem
+*.key
+auth.json
+credentials.json
+*.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local tools and OS files
+node_modules/
+.DS_Store

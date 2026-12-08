@@ -1,0 +1,34 @@
+{
+  "name": "team",
+  "description": "Agent team",
+  "version": "1.0.0",
+  "project": "../project",
+  "supervisor": {
+    "model": "opus",
+    "fallback_models": [
+      "sonnet"
+    ],
+    "max_concurrent": 2
+  },
+  "workers": {
+    "models": {
+      "claude": "opus"
+    },
+    "effort": "medium",
+    "max_runtime_minutes": 120,
+    "attempts": 2
+  },
+  "session": {
+    "idle_wake_minutes": 5,
+    "deadline_grace_minutes": 10
+  },
+  "approval": "autonomous",
+  "notifications": {
+    "card_events": "silent",
+    "progress_every_minutes": 120
+  },
+  "language": {
+    "owner": "en",
+    "internal": "en"
+  }
+}
